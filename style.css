@@ -1,0 +1,19 @@
+body { font-family: sans-serif; margin: 0; background: #f0f2f5; }
+header { 
+    background: #1877f2; color: white; padding: 15px; 
+    display: flex; justify-content: space-between; align-items: center;
+    position: sticky; top: 0; z-index: 10;
+}
+.nav-btn { color: white; text-decoration: none; font-weight: bold; background: rgba(0,0,0,0.1); padding: 5px 10px; border-radius: 5px; }
+.container { padding: 15px; }
+#searchBox { 
+    width: 100%; padding: 12px; margin-bottom: 20px; 
+    border: 1px solid #ddd; border-radius: 20px; box-sizing: border-box; 
+}
+.video-card { background: white; border-radius: 10px; margin-bottom: 20px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+video { width: 100%; max-height: 300px; background: black; }
+.video-info { padding: 10px; }
+.video-title { font-weight: bold; font-size: 1.1em; }
+.upload-section { background: white; padding: 20px; border-radius: 10px; }
+input[type="text"], input[type="file"] { width: 100%; margin-bottom: 15px; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+button { width: 100%; padding: 12px; background: #42b72a; color: white; border: none; border-radius: 5px; font-weight: bold; font-size: 1em; }
